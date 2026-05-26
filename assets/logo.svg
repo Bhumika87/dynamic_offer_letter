@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="90" viewBox="0 0 360 90">
+  <rect x="6" y="10" width="70" height="70" rx="16" fill="#2563eb"/>
+  <path d="M43 24v22.8l11.8 21.2H28.6L40.4 46.8V24h2.6z" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 68h17" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <text x="92" y="56" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="34" fill="#2563eb">EQAS</text>
+  <text x="190" y="56" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="34" fill="#3b82f6">Online</text>
+</svg>
